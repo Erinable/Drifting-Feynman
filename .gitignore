@@ -1,0 +1,47 @@
+# Build artifacts
+build/
+bin/
+out/
+dist/
+
+# Object files and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+hello
+
+# vcpkg
+vcpkg_installed/
+vcpkg-export-*/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Project Generated Metadata (Syllabus is the Law)
+# These should be regenerated from syllabus.md in fresh environments
+curriculum.json
+knowledge.json
+.progress.json
+labs/
+
+# IDE/Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store

@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/Users/hanguoliang01/.gemini/antigravity/playground/drifting-feynman",
+    "command": "/usr/bin/clang++ -std=c++17 -Wall -Wextra -o hello hello.cpp",
+    "file": "hello.cpp"
+  }
+]
